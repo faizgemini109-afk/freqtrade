@@ -4,6 +4,9 @@ Main Freqtrade bot script.
 Read the documentation to know what cli arguments you need.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 import sys
 
